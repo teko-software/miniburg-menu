@@ -737,7 +737,8 @@ const PRODUCTS = [
     desc:'3 Mini Veggie. Papas fritas y salsa cheddar.',
     fixed:{veggie:3} },
   { id:'simple', cat:'combos', name:'Combo Simple', price:9000, img:'img/combo-simple.webp',
-    desc:'2 minis a elección + papas fritas + salsa cheddar.', pick:2 },
+    desc:'3 minis simples (pan, carne y queso cheddar) + papas fritas + salsa cheddar.',
+    fixed:{simple:3} },
   { id:'individual', cat:'combos', name:'Combo Individual', price:5000, img:'img/combo-individual.webp', tag:'Para vos', tagY:true,
     desc:'1 mini a elección + papas fritas + salsa cheddar.', pick:1 },
 
@@ -755,7 +756,9 @@ const $$ = (s, el=document) => [...el.querySelectorAll(s)];
 const money = n => '$' + n.toLocaleString('es-AR');
 const icon = (id, cls='') => `<svg class="${cls}"><use href="#${id}"/></svg>`;
 const miniById = id => MINIS.find(m => m.id === id);
-const flavorsText = f => Object.entries(f).filter(([,q])=>q>0).map(([id,q]) => `${q} ${miniById(id).name}`).join(', ');
+/* Minis que van solo dentro de un combo y no aparecen en la carta de minis */
+const MINIS_DE_COMBO = { simple:'Simple' };
+const flavorsText = f => Object.entries(f).filter(([,q])=>q>0).map(([id,q]) => `${q} ${miniById(id)?.name || MINIS_DE_COMBO[id]}`).join(', ');
 const waLink = text => `https://wa.me/${CONFIG.whatsapp}` + (text ? `?text=${encodeURIComponent(text)}` : '');
 
 /* ===================== Render ===================== */
