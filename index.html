@@ -43,8 +43,10 @@
   --ease:cubic-bezier(.2,.8,.2,1);
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:130px}
-body{background:var(--black);color:var(--white);font-family:var(--f-body);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+/* clip (no hidden): recorta lo que sobresale a los costados sin romper la barra fija ni la pegajosa en Chrome del celular */
+html{scroll-behavior:smooth;scroll-padding-top:130px;overflow-x:clip}
+body{background:var(--black);color:var(--white);font-family:var(--f-body);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:clip}
+@supports not (overflow:clip){body{overflow-x:hidden}}
 body::before{ /* textura sutil tipo pizarrón */
   content:"";position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.5;
   background:radial-gradient(circle at 15% 10%,rgba(209,15,34,.10),transparent 40%),radial-gradient(circle at 90% 60%,rgba(249,223,22,.06),transparent 45%);
