@@ -1,0 +1,42 @@
+# MiniBURG
+
+> Mini hamburguesas, combos y packs en Oberá, Misiones (Argentina). "Minis, grandes sabores." Abre de jueves a domingo de 20 a 00 h. Los pedidos se arman en la web y se envían por WhatsApp, con delivery o retiro en el local.
+
+Los precios están en el menú de la web, que es la información vigente: https://miniburg-obera.pages.dev/
+
+## Datos del local
+
+- Dirección: San Martín 1041, Oberá, Misiones, Argentina
+- Horario: jueves, viernes, sábado y domingo, de 20:00 a 00:00
+- Pedidos: desde la web, que arma el mensaje y lo abre en WhatsApp (+54 9 3755 65-6996)
+- Entrega: delivery o retiro en el local
+- Instagram: https://www.instagram.com/miniburg.obera/
+
+## Las minis
+
+- Black: pan negro, medallón de carne, cheddar, jamón, morrón ahumado y salsa especial de la casa. Es la favorita.
+- Clásica: pan tradicional, medallón de carne, queso, lechuga, tomate y aderezo a elección (mayonesa, kétchup o mostaza).
+- Bacon & Cebolla: pan tradicional, medallón de carne, queso, bacon, cebolla caramelizada y aderezo a elección.
+- De Pollo: pan tradicional, medallón de pollo, queso, lechuga, tomate y salsa especial de la casa.
+- Veggie: pan tradicional, medallón vegetal, queso, lechuga, tomate y salsa especial de la casa.
+- Pepinillos & Provolone: pan tradicional, medallón de carne, queso provolone, pepinillos, cebolla y salsa especial de la casa.
+
+## Combos (todos con papas fritas y salsa cheddar)
+
+- Combo 1: Mini Black, Mini Clásica y Mini Bacon & Cebolla.
+- Combo 2: Mini Black, Mini Clásica y Mini de Pollo.
+- Combo Veggie: 3 Mini Veggie.
+- Combo Simple: 3 minis simples (pan, carne y queso cheddar).
+- Combo Individual: 1 mini a elección.
+
+## Packs para armar (con papas fritas y salsa cheddar)
+
+- Pack 3: 3 minis a elección.
+- Pack 6: 6 minis a elección, para 2.
+- Pack 12: 12 minis a elección, para la juntada.
+
+## Cómo pedir
+
+1. Entrar a https://miniburg-obera.pages.dev/ y sumar combos o armar un pack.
+2. Revisar el pedido, elegir delivery o retiro y completar los datos.
+3. Tocar "Enviar pedido por WhatsApp": el pedido llega armado al chat del local.
