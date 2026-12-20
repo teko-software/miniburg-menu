@@ -538,7 +538,7 @@ html.calm .steam,html.calm .loader{display:none}
       <p class="lead">Seis minis con personalidad, papas siempre crujientes y salsa cheddar en cada combo. El plan perfecto para compartir… o no.</p>
       <div class="hero-ctas">
         <a href="#combos" class="btn btn-y">Ver el menú <svg><use href="#i-arrow"/></svg></a>
-        <a href="#" class="btn btn-o" data-wa>Pedir por WhatsApp <svg><use href="#i-wa"/></svg></a>
+        <a href="#" class="btn btn-o" data-wa data-clic="whatsapp-portada">Pedir por WhatsApp <svg><use href="#i-wa"/></svg></a>
       </div>
     </div>
   </div>
@@ -634,13 +634,13 @@ html.calm .steam,html.calm .loader{display:none}
         <p>Pasá a retirar o pedí con delivery. Las minis salen calentitas de jueves a domingo.</p>
       </div>
       <div class="info-grid">
-        <a class="info reveal" href="https://www.google.com/maps/search/?api=1&query=San%20Mart%C3%ADn%201041%2C%20Ober%C3%A1%2C%20Misiones" target="_blank" rel="noopener">
+        <a class="info reveal" data-clic="mapa" href="https://www.google.com/maps/search/?api=1&query=San%20Mart%C3%ADn%201041%2C%20Ober%C3%A1%2C%20Misiones" target="_blank" rel="noopener">
           <svg><use href="#i-pin"/></svg><div><small>Dónde estamos</small><b>San Martín 1041</b><span>Oberá · Ver en el mapa</span></div><svg class="go"><use href="#i-arrow"/></svg>
         </a>
         <div class="info reveal">
           <svg><use href="#i-clock"/></svg><div><small>Horario</small><b>Jueves a domingo</b><span>De 20 a 00 hs</span></div><span class="status" data-status></span>
         </div>
-        <a class="info reveal" href="#" data-wa>
+        <a class="info reveal" href="#" data-wa data-clic="whatsapp-local">
           <svg><use href="#i-wa"/></svg><div><small>Pedidos por WhatsApp</small><b>3755 656996</b><span>Escribinos</span></div><svg class="go"><use href="#i-arrow"/></svg>
         </a>
         <a class="info reveal" href="mailto:Miniburgobera@gmail.com">
@@ -653,8 +653,8 @@ html.calm .steam,html.calm .loader{display:none}
           <h2>¿Se te hizo <span>agua</span> la boca?</h2>
           <p>Pedí ahora y seguinos en Instagram para enterarte de promos y novedades.</p>
           <div class="btns">
-            <a href="#" class="btn btn-dark" data-wa><svg><use href="#i-wa"/></svg>Pedir ahora</a>
-            <a href="#" class="btn btn-o" data-ig><svg><use href="#i-ig"/></svg>Instagram</a>
+            <a href="#" class="btn btn-dark" data-wa data-clic="whatsapp-final"><svg><use href="#i-wa"/></svg>Pedir ahora</a>
+            <a href="#" class="btn btn-o" data-ig data-clic="instagram"><svg><use href="#i-ig"/></svg>Instagram</a>
           </div>
         </div>
         <img src="img/combo-simple.webp" alt="Tres minis simples con papas fritas y salsa cheddar" loading="lazy">
@@ -664,7 +664,7 @@ html.calm .steam,html.calm .loader{display:none}
         <iframe src="https://www.google.com/maps?q=San%20Mart%C3%ADn%201041%2C%20Ober%C3%A1%2C%20Misiones&output=embed" title="Mapa: MiniBURG en San Martín 1041, Oberá" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
         <div class="map-bar">
           <div><small>Cómo llegar</small><b>San Martín 1041 · Oberá</b></div>
-          <a class="btn btn-y" href="https://www.google.com/maps/dir/?api=1&destination=San%20Mart%C3%ADn%201041%2C%20Ober%C3%A1%2C%20Misiones" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Cómo llegar</a>
+          <a class="btn btn-y" data-clic="mapa" href="https://www.google.com/maps/dir/?api=1&destination=San%20Mart%C3%ADn%201041%2C%20Ober%C3%A1%2C%20Misiones" target="_blank" rel="noopener"><svg><use href="#i-pin"/></svg>Cómo llegar</a>
         </div>
       </div>
     </div>
@@ -678,8 +678,8 @@ html.calm .steam,html.calm .loader{display:none}
     <img src="img/logo.png" alt="MiniBURG">
     <div class="slogan">MINIS, <span class="y">GRANDES</span> <span class="r">SABORES.</span></div>
     <div class="social">
-      <a href="#" data-wa aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
-      <a href="#" data-ig aria-label="Instagram @miniburg.obera"><svg><use href="#i-ig"/></svg></a>
+      <a href="#" data-wa data-clic="pie-whatsapp" aria-label="WhatsApp"><svg><use href="#i-wa"/></svg></a>
+      <a href="#" data-ig data-clic="instagram" aria-label="Instagram @miniburg.obera"><svg><use href="#i-ig"/></svg></a>
       <a href="mailto:Miniburgobera@gmail.com" aria-label="Mail"><svg><use href="#i-mail"/></svg></a>
     </div>
     <p class="foot-info">Jueves a domingo de 20 a 00 hs</p>
@@ -687,7 +687,7 @@ html.calm .steam,html.calm .loader{display:none}
   </div>
 </footer>
 
-<a href="#" class="wa-float" data-wa aria-label="Pedir por WhatsApp"><svg><use href="#i-wa"/></svg></a>
+<a href="#" class="wa-float" data-wa data-clic="whatsapp-flotante" aria-label="Pedir por WhatsApp"><svg><use href="#i-wa"/></svg></a>
 <button class="mbar" id="mbar"><span><svg width="20" height="20" style="vertical-align:-3px"><use href="#i-cart"/></svg> Ver mi pedido (<span id="mbarCount">0</span>)</span><b id="mbarTotal">$0</b></button>
 
 <!-- Overlay, carrito y modal -->
@@ -851,6 +851,20 @@ $('#marquee2').innerHTML = [...mq2,...mq2,...mq2].map(t=>`<span>${t}<i></i></spa
 $$('[data-wa]').forEach(a => { a.href = waLink(`¡Hola ${CONFIG.negocio}! 🍔 Quiero hacer un pedido.`); a.target='_blank'; a.rel='noopener'; });
 $$('[data-ig]').forEach(a => { a.href = `https://instagram.com/${CONFIG.instagram}`; a.target='_blank'; a.rel='noopener'; });
 
+/* ===================== Clics (cuántas veces se toca cada botón) =====================
+   Solo en la web publicada. Manda únicamente el nombre del botón al contador de teko:
+   nada de la persona (ni número, ni IP, ni cookies). Si agregan un data-clic nuevo,
+   súmenlo también a BOTONES_MINIBURG en src/clics.js del bot (si no, se descarta). */
+const URL_CLIC = 'https://teko-bot-whatsapp.tekosoftware.workers.dev/clic?web=miniburg&b=';
+const contarClic = b => {
+  if (location.hostname !== 'miniburg-obera.pages.dev' || !navigator.sendBeacon) return;
+  try { navigator.sendBeacon(URL_CLIC + encodeURIComponent(b)); } catch (e) { /* si falla, no pasa nada */ }
+};
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[data-clic], a[data-wa]');
+  if (a) contarClic(a.dataset.clic || 'whatsapp-otro');
+}, { capture: true });
+
 /* ===================== Carrito ===================== */
 let cart = [];
 try { cart = JSON.parse(localStorage.getItem('miniburg-cart')) || []; } catch(e){ cart = []; }
@@ -945,6 +959,7 @@ $$('#deliverySeg button').forEach(b => b.addEventListener('click', () => {
 }));
 $('#sendWa').addEventListener('click', () => {
   if (!cart.length) return;
+  contarClic('pedido-whatsapp');
   let total = 0;
   const lines = cart.map(l => {
     const p = PRODUCTS.find(x=>x.id===l.id); total += p.price*l.qty;
