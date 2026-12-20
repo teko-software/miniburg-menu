@@ -3,8 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>MiniBURG · Menú</title>
-<meta name="description" content="MiniBURG — Minis, grandes sabores. Mini hamburguesas, combos y packs. Pedí por WhatsApp.">
+<title>MiniBURG · Mini hamburguesas en Oberá | Menú y pedidos por WhatsApp</title>
+<meta name="description" content="Mini hamburguesas, combos y packs en Oberá, Misiones. San Martín 1041, de jueves a domingo de 20 a 00 h. Mirá el menú con precios y pedí por WhatsApp.">
+<link rel="canonical" href="https://miniburg-obera.pages.dev/">
+<meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#0a0a0a">
 <!-- Vista previa al compartir el link (WhatsApp, Instagram, Facebook) -->
 <meta property="og:type" content="website">
@@ -18,6 +20,54 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="MiniBURG: tres mini hamburguesas con cheddar y papas fritas">
 <meta name="twitter:card" content="summary_large_image">
+<!-- Datos del local para Google (horario, dirección, menú). Si cambian, actualizarlos también acá. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "@id": "https://miniburg-obera.pages.dev/#local",
+  "name": "MiniBURG",
+  "slogan": "Minis, grandes sabores",
+  "description": "Mini hamburguesas, combos y packs en Oberá, Misiones. Pedidos por WhatsApp.",
+  "url": "https://miniburg-obera.pages.dev/",
+  "image": "https://miniburg-obera.pages.dev/img/og-miniburg.jpg",
+  "logo": "https://miniburg-obera.pages.dev/img/logo.png",
+  "servesCuisine": [
+    "Hamburguesas",
+    "Comida rápida"
+  ],
+  "priceRange": "$5.000 - $40.000",
+  "currenciesAccepted": "ARS",
+  "telephone": "+54 9 3755 65-6996",
+  "email": "Miniburgobera@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "San Martín 1041",
+    "addressLocality": "Oberá",
+    "addressRegion": "Misiones",
+    "addressCountry": "AR"
+  },
+  "hasMap": "https://www.google.com/maps/search/?api=1&query=San%20Mart%C3%ADn%201041%2C%20Ober%C3%A1%2C%20Misiones",
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Thursday",
+        "Friday",
+        "Saturday",
+        "Sunday"
+      ],
+      "opens": "20:00",
+      "closes": "23:59"
+    }
+  ],
+  "hasMenu": "https://miniburg-obera.pages.dev/#combos",
+  "acceptsReservations": false,
+  "sameAs": [
+    "https://www.instagram.com/miniburg.obera/"
+  ]
+}
+</script>
 <link rel="icon" href="img/logo.png">
 <link rel="apple-touch-icon" href="img/logo.png">
 <script>if (/[?&]calma\b/.test(location.search)) document.documentElement.classList.add('calm');</script>
@@ -95,6 +145,7 @@ header.solid{background:rgba(10,10,10,.85);backdrop-filter:blur(14px);-webkit-ba
 .kicker{display:inline-flex;align-items:center;gap:10px;font-family:var(--f-label);letter-spacing:3px;font-size:18px;color:var(--yellow);border:1px solid var(--line);padding:6px 14px;border-radius:999px;background:rgba(0,0,0,.4)}
 .kicker .dot{width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 0 rgba(209,15,34,.7);animation:pulse 1.8s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 10px rgba(209,15,34,0)}100%{box-shadow:0 0 0 0 rgba(209,15,34,0)}}
+.hero-h1{margin:0;font-size:inherit;line-height:0}
 .hero-logo{width:min(560px,100%);margin:22px 0 8px;filter:drop-shadow(0 10px 40px rgba(0,0,0,.6))}
 .slogan{font-family:var(--f-label);font-size:clamp(26px,4.4vw,40px);letter-spacing:.32em;line-height:1.1}
 .hero p.lead{color:#ddd;font-size:clamp(17px,2vw,20px);margin:18px 0 32px;max-width:480px}
@@ -533,7 +584,7 @@ html.calm .steam,html.calm .loader{display:none}
   <div class="wrap">
     <div class="hero-content">
       <span class="kicker" id="kicker"><span class="dot"></span><span id="kickerTxt">Recién salidas de la plancha</span></span>
-      <img class="hero-logo" src="img/logo.png" alt="MiniBURG">
+      <h1 class="hero-h1"><img class="hero-logo" src="img/logo.png" alt="MiniBURG, mini hamburguesas en Oberá"></h1>
       <div class="slogan">MINIS, <span class="y">GRANDES</span> <span class="r">SABORES.</span></div>
       <p class="lead">Seis minis con personalidad, papas siempre crujientes y salsa cheddar en cada combo. El plan perfecto para compartir… o no.</p>
       <div class="hero-ctas">

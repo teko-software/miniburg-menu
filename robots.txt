@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://miniburg-obera.pages.dev/sitemap.xml
